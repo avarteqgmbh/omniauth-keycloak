@@ -1,4 +1,7 @@
 # Changelog
+### 3.7.10 -  2026-12-02
+* cve fixes
+
 ### 3.7.9 -  2026-11-17
 * version bump
 
