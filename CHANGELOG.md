@@ -1,4 +1,8 @@
 # Changelog
+### 3.8.0 -  2026-12-14
+* Bump gems affected by CVEs (#26)
+* Update gems (#28)
+
 ### 3.7.10 -  2026-12-02
 * cve fixes
 
